@@ -1,7 +1,7 @@
 # Deep-fake-detection
-#  Deepfake Image Detection using CNN and Vision Transformers
+#  Deepfake Image Detection using MobileNetV2 CNN Model.
 
-This project aims to detect deepfake images using a hybrid approach that combines Convolutional Neural Networks (CNNs) and Vision Transformers (ViTs). Deepfakes pose a growing threat to digital authenticity, and this project contributes to building robust AI solutions for their detection.
+This project aims to detect deepfake images using a hybrid approach that combines Convolutional Neural Networks (CNNs)- MobileNetV2 and Vision Transformers (ViTs). Deepfakes pose a growing threat to digital authenticity, and this project contributes to building robust AI solutions for their detection.
 
 ##  Project Goals
 
